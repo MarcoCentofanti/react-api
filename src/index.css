@@ -1,7 +1,10 @@
-
+body{
+  font-size: .7rem
+  ;
+}
 
 .actress_image{
-  width: 200px;
+  width: 150px;
 }
 
 .actressCard {
@@ -9,12 +12,16 @@
 }
 
 .img-box{
-  width: 200px;
-  height: 270px;
+  width: 150px;
+  height: 200px;
   background-color: black;
 }
 
 .no-image{
   color: white;
   font-size: 200px;
+}
+
+.totalCard{
+  height: 250px;
 }

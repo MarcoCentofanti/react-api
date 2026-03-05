@@ -1,11 +1,11 @@
 export default function Card({data, children}) {
 
   return (
-        <div>
+        <div className="">
         {children}
-        <div className='col-12 d-flex flex-wrap'>
+        <div className='col-12 d-flex flex-wrap '>
           {data.map(element => (
-            <div key={element.id} className='actressCard mb-3 d-flex'>
+            <div key={element.id} className='actressCard mb-3 d-flex totalCard'>
               <div className='img-box col-4 me-2'>
                {/* <span className='no-image '>?</span>  */}
                 <img className='actress_image' src={element.image} alt="" />
