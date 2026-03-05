@@ -12,9 +12,12 @@ export default function Card({data, children}) {
               </div>
             <div>
               <h4 className='mt-2'>{element.name}</h4>
+              <div className="d-flex ">
+                <p className="me-3">🗓️ {element.birth_year}</p>
+                <p>🌎 {element.nationality}</p>
+              </div>
               <p>{element.biography}</p>
-              <p>🗓️ {element.birth_year}</p>
-              <p>🌎 {element.nationality}</p>
+              <p>{element.most_famous_movies}</p>
             </div>
             </div>
     ))}
