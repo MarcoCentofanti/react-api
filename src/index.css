@@ -1,0 +1,20 @@
+
+
+.actress_image{
+  width: 200px;
+}
+
+.actressCard {
+  border: 1px solid black;
+}
+
+.img-box{
+  width: 200px;
+  height: 270px;
+  background-color: black;
+}
+
+.no-image{
+  color: white;
+  font-size: 200px;
+}
